@@ -1,6 +1,6 @@
 # stats-homework
 
-大连理工大学（DUT）数理统计方法课程作业自动化 Claude Code Skill。
+大连理工大学（DUT）《高级统计方法》课程作业自动化 Claude Code Skill。
 
 ## 功能
 
@@ -26,12 +26,12 @@
 ### 安装 Skill
 
 ```bash
-git clone https://github.com/lzhpang/stats-homework.git ~/.claude/skills/stats-homework
+git clone https://github.com/lzhpang/DUT-stats.skill.git ~/.claude/skills/DUT-stats.skill
 ```
 
 Windows 路径：
 ```bash
-git clone https://github.com/lzhpang/stats-homework.git %USERPROFILE%\.claude\skills\stats-homework
+git clone https://github.com/lzhpang/DUT-stats.skill.git %USERPROFILE%\.claude\skills\DUT-stats.skill
 ```
 
 ## 使用方法
@@ -117,10 +117,9 @@ table(pred, actual)
 
 ## 适用范围
 
-- 大连理工大学《数理统计方法》课程
+- 大连理工大学《高级统计方法》课程
 - 使用 ISLR（统计学习导论）教材的作业
-- 涵盖：逻辑斯谛回归、LDA/QDA、KNN、线性回归、共线性等
-
+  
 ## License
 
 MIT
